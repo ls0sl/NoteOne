@@ -1,0 +1,1 @@
+NoteOne is a local-first journal for Windows and Android with rich-text editing, PDF and document import/export, and optional Git sync.

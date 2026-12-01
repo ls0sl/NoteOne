@@ -1,0 +1,68 @@
+.git-workflow {
+  box-sizing: border-box;
+  width: min(1120px, 94vw);
+  padding: 24px;
+  color: var(--ui-ink, #263a47);
+}
+.git-workflow-heading, .git-workflow-actions, .git-merge-choices {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.git-workflow-heading { justify-content: space-between; }
+.git-workflow-heading h2 { margin: 0; }
+.git-workflow-actions { justify-content: flex-end; margin-top: 20px; }
+.git-workflow button, .git-workflow select {
+  padding: 7px 12px;
+  border: 1px solid var(--ui-line, #c9d9e1);
+}
+.git-workflow button:disabled { opacity: .55; }
+.git-workflow select { max-width: 100%; }
+.git-merge-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  border: 1px solid var(--ui-line, #c9d9e1);
+  background: var(--ui-line, #c9d9e1);
+  margin: 16px 0 12px;
+}
+.git-history-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.git-merge-pane { min-width: 0; background: var(--workspace-paper, white); padding: 14px; }
+.git-merge-pane h3 { margin: 0 0 8px; font-size: 15px; }
+.git-merge-pane h3 small { display: block; font-weight: normal; color: var(--ui-muted, #627481); }
+.git-note-preview, .git-result-editor {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 132px;
+  max-height: 32vh;
+  overflow: auto;
+  overflow-wrap: anywhere;
+  line-height: 1.65;
+}
+.git-note-preview img, .git-result-editor img { max-width: 100%; height: auto; }
+.git-result-editor {
+  padding: 8px;
+  margin-bottom: 8px;
+  border: 1px solid var(--ui-line, #c9d9e1);
+  background: var(--workspace-paper, white);
+  color: inherit;
+  font: inherit;
+}
+.git-workflow pre { white-space: pre-wrap; max-height: 24vh; overflow: auto; overflow-wrap: anywhere; margin: 0; }
+.git-changed-line { background: var(--ui-soft, #dceef5); }
+.git-choice-confirmed, .git-workflow-notice { background: var(--ui-soft, #dceef5); padding: 8px 12px; white-space: pre-wrap; }
+.git-raw-version, .git-base-version, .git-developer { margin: 10px 0; }
+.git-chunks { border: 1px solid var(--ui-line, #c9d9e1); font-size: 13px; margin-bottom: 8px; }
+.git-chunks button[aria-pressed="true"] { background: var(--ui-soft, #dceef5); }
+.git-change-list, .git-session-list { padding: 0; list-style: none; }
+.git-change-list { max-height: 32vh; overflow: auto; }
+.git-change-row { display: flex; gap: 8px; padding: 6px 0; flex-wrap: wrap; align-items: baseline; border-bottom: 1px solid var(--ui-line, #c9d9e1); }
+.git-change-row small { color: var(--ui-muted, #627481); }
+.git-session-list > li { padding: 8px 0; border-bottom: 1px solid var(--ui-line, #c9d9e1); }
+@media (max-width: 700px) {
+  .git-workflow { padding: 15px; }
+  .git-merge-grid { grid-template-columns: 1fr; }
+  .git-note-preview { min-height: 65px; }
+}

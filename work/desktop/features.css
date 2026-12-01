@@ -1,0 +1,34 @@
+body{--library-width:232px;--list-width:326px;display:grid;grid-template-columns:var(--library-width) var(--list-width) minmax(0,1fr)}
+.sidebar{grid-column:1;grid-row:1}.timeline{grid-column:2;grid-row:1}main{grid-column:3;grid-row:1}
+body.hide-library{--library-width:0px}body.hide-list{--list-width:0px}
+body.hide-library>.sidebar,body.hide-list>.timeline{display:none}
+.editor-top{position:sticky;top:0;z-index:3;background:#fff;gap:12px;padding-inline:20px;min-height:68px;height:auto;flex-wrap:wrap;padding-block:12px}
+.layout-controls{display:flex;align-items:center;gap:3px;flex-wrap:wrap}.layout-controls button{padding:7px 9px;border:1px solid #e5ebe3;font-size:11px;white-space:nowrap}.layout-controls button.active,.layout-controls button[aria-pressed="true"]{background:#eaf0e6;color:#41634f}.layout-divider{height:16px;width:1px;background:#e6ebe2;margin-inline:5px}
+#crumb{font-size:10px}.editor-top .save-state{margin-left:auto}.editor-top>#mobileMenu{display:none!important}
+body[data-writing="split"] #document{max-width:1600px;padding-inline:34px}
+#writingSurface{min-width:0}#writePane{min-width:0}#readingPane{display:none;min-width:0}
+#plainNotePane{display:none}
+body[data-writing="plain"] #plainNotePane{display:block}
+body[data-writing="plain"] #writingSurface:not([data-note-format="html"]) #writePane,
+body[data-writing="plain"] .mode-panel,
+body[data-writing="plain"] .toolbar,
+body[data-writing="plain"] #writingSurface[data-note-format="html"] #plainNoteEditor{display:none!important}
+body[data-writing="plain"] #writingSurface[data-note-format="html"] .plain-note-head:has(#restorePlainNote[hidden]){display:none}
+body[data-writing="plain"] #document{max-width:980px}.plain-note-head{display:flex;justify-content:space-between;align-items:center;gap:15px;font-size:10px;color:#8b9980;margin-top:26px;margin-bottom:12px;line-height:1.8}.plain-note-head button{color:#9c7963;white-space:nowrap;padding:6px}#plainNoteEditor{display:block;width:100%;min-height:52vh;border:0;outline:none;background:#fff;resize:vertical;color:#45554a;font:16px/2.1 "Segoe UI","Microsoft YaHei",sans-serif;padding:8px 0;overflow-wrap:anywhere}
+body[data-writing="split"] #writingSurface{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+body[data-writing="split"] #readingPane,body[data-writing="read"] #readingPane{display:block}
+body[data-writing="read"] .reading-head{display:none}
+body[data-writing="split"] #writePane>#previewPanel{display:none!important}
+.reading-head{display:flex;justify-content:space-between;align-items:center;padding:11px 0 15px;border-bottom:1px solid #e7ece2;gap:12px;color:#929d89;font-size:11px}.reading-head select{font-size:11px;padding:5px 8px;background:#f6f8f3;border:1px solid #e5ebde;border-radius:5px;max-width:180px}
+#readingContent{white-space:pre-wrap;overflow-wrap:anywhere;line-height:2;font-size:15px;padding:20px 0;min-height:330px;color:#45554a;outline:none}#readingContent.rendered{white-space:normal}#readingContent img{max-width:100%;height:auto;border-radius:8px}
+#readingContent.rendered p{margin:0 0 20px}
+#readingContent.rendered :is(h1,h2,h3){line-height:1.6}
+body[data-writing="read"] #writePane,body[data-writing="read"] .mode-panel,body[data-writing="read"] .toolbar,body[data-writing="read"] #imageTools{display:none!important}
+body[data-writing="read"] #title{pointer-events:none}body[data-writing="read"] .entry-meta input,body[data-writing="read"] .entry-meta select,body[data-writing="read"] .document-meta input,body[data-writing="read"] .document-meta select{pointer-events:none}
+body[data-writing="read"] #document{max-width:980px}body[data-writing="read"] #readingContent{font-size:16px;line-height:2.1}
+.sidebar-bottom{padding-top:12px}.sidebar{min-height:0;overflow-y:auto}.sidebar-bottom>button{padding-block:9px}
+.feature-dialog{width:700px;max-width:94vw}.feature-field{display:flex;flex-direction:column;gap:9px;margin:20px 0;color:#6f7e67;font-size:12px}.feature-field>input,.feature-field>select,.key-row input{border:1px solid #dde5d6;border-radius:6px;background:#fbfcf9;padding:12px;color:#3e513f;min-width:0;width:100%}.feature-field>input{font-family:Consolas,"Microsoft YaHei",monospace}.key-row{display:flex;gap:8px;align-items:center}.key-row input{flex:1}.key-row button{white-space:nowrap;padding:10px;background:#eef3e9;font-size:11px}.check-field{display:flex;gap:8px;align-items:center;font-size:12px;color:#7d8c72;margin:16px 0}.feature-status{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;line-height:1.9;padding:13px 15px;background:#f4f7f0;border-radius:6px;color:#6b7e60;margin:18px 0;max-height:220px;overflow:auto}.git-actions{display:flex;gap:10px;flex-wrap:wrap}.git-actions button{padding:12px 20px;border:1px solid #e0e8d8}.git-actions .primary{border:0}#dayOnePreview:empty{display:none}#confirmDayOne{margin-top:18px}.sync-running{cursor:progress}.sync-running #gitDialog{cursor:default}
+@media(min-width:1500px){body{--library-width:250px;--list-width:360px}}
+@media(max-width:1200px){body{--library-width:195px;--list-width:275px}.editor-top{gap:8px}.layout-controls button{font-size:10px;padding:6px}.editor-top #crumb{display:none}}
+@media(max-width:900px){body{--library-width:175px;--list-width:240px}.sidebar{display:flex}.timeline{display:flex}#document{padding-inline:22px}body[data-writing="split"] #writingSurface{grid-template-columns:1fr}.editor-top .save-state{order:2;width:100%;margin:0}body[data-writing="split"] #document{padding-inline:22px}}
+.git-transfer-actions { margin-top: 16px; }

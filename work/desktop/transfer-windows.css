@@ -1,0 +1,79 @@
+.transfer-dialog { width: min(540px, calc(100vw - 32px)); }
+.transfer-dialog header, .group-dialog-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+.transfer-dialog header button, .group-dialog-heading button {
+  padding: 3px 9px;
+  color: var(--ui-ink);
+  font-size: 20px;
+}
+.transfer-scope, .transfer-actions, .group-picker-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.transfer-scope { margin: 16px 0; }
+.transfer-scope button, .transfer-actions button:not(.primary), .group-picker-actions button:not(.primary) {
+  padding: 8px 12px;
+  border: 1px solid var(--ui-line);
+  color: var(--ui-ink);
+}
+.transfer-scope button[aria-pressed="true"] { color: var(--ui-accent-deep); background: var(--ui-soft); }
+#transferOptions { display: grid; gap: 12px; margin: 14px 0; }
+#transferOptions label { display: grid; gap: 5px; color: var(--ui-ink); }
+.transfer-dialog input:not([type=file]), .transfer-dialog select, #groupNoteSearch {
+  width: 100%;
+  min-width: 0;
+  padding: 8px 10px;
+  background: var(--ui-faint);
+  border: 1px solid var(--ui-line);
+  border-radius: 6px;
+  color: var(--ui-ink);
+}
+#transferHint, #transferContext { margin: 8px 0; }
+#transferStatus { white-space: pre-wrap; overflow-wrap: anywhere; color: var(--ui-ink); max-height: 170px; overflow: auto; }
+.transfer-actions { justify-content: flex-end; margin-top: 14px; }
+.transfer-route-actions { display: grid; gap: 8px; margin-top: 16px; }
+.transfer-route-actions button {
+  display: grid;
+  gap: 3px;
+  padding: 9px 12px;
+  text-align: left;
+  border: 1px solid var(--ui-line);
+  color: var(--ui-ink);
+}
+.transfer-route-actions button:hover { background: var(--ui-soft); }
+.transfer-route-actions small { color: var(--ui-muted); }
+.transfer-route-actions .transfer-route-back { justify-self: start; border-color: transparent; }
+#transferLegacy { margin-right: auto; }
+.group-dialog { width: min(520px, calc(100vw - 32px)); }
+.group-edit-form { margin-top: 15px; }
+#groupRows .group-row { gap: 4px; padding-block: 6px; }
+#groupRows .group-row-name {
+  flex: 1 1 120px;
+  color: var(--ui-accent-deep);
+  text-align: left;
+  overflow-wrap: anywhere;
+  background: var(--ui-faint);
+  font-size: 13px;
+}
+#groupRows .group-row-name:hover { background: var(--ui-soft); }
+.group-picker-actions { justify-content: space-between; margin-top: 12px; }
+#groupNoteSearch { flex: 1 1 150px; width: auto; }
+#groupNoteCandidates { max-height: 285px; overflow: auto; margin-top: 8px; }
+#groupNoteCandidates label {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 2px 8px;
+  padding: 7px 4px;
+  border-bottom: 1px solid var(--ui-line);
+  cursor: pointer;
+}
+#groupNoteCandidates label input { grid-row: span 2; }
+#groupNoteCandidates label span { overflow-wrap: anywhere; }
+#groupNoteCandidates label small { color: var(--ui-muted); }

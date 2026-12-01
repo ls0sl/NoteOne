@@ -1,0 +1,15 @@
+/outputs/
+/work/desktop/payload/
+/work/desktop/payload-build-*/
+/work/desktop/payload.zip
+/work/android/build/
+/work/android/.signing/
+/work/android-sdk/
+/work/qa-*/
+/work/android/qa-*/
+__pycache__/
+*.idsig
+*.p12
+*.jks
+*.keystore
+*.log

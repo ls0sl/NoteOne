@@ -1,0 +1,15 @@
+name: Bug report
+description: Report a reproducible NoteOne issue using generated data
+body:
+  - type: input
+    id: version
+    attributes:
+      label: NoteOne version and platform
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps with generated data, expected result, and actual result
+    validations:
+      required: true
