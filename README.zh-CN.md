@@ -4,6 +4,10 @@
 
 NoteOne 是面向 Windows 和安卓的本地优先日记与笔记应用。日记可在本机编辑和查阅，也可以通过自己的 GitHub 私有仓库在设备间同步。
 
+![NoteOne Windows 预览版的日记本、时间列表和富文本编辑器](docs/screenshots/windows-journal.png)
+
+![NoteOne Windows 预览版的三栏 Git 冲突编辑器](docs/screenshots/git-merge.png)
+
 ## 功能
 
 - 日记本、分组、搜索和星标。正文支持富文本、截图、表格、批注、草稿和代码块。
@@ -30,6 +34,6 @@ python work/desktop/prepare.py
 
 构建安卓版本的说明见[英文 README](README.md#build-from-source)。也可查看 [Git 同步和恢复](docs/git-sync.md)、[工程架构](docs/architecture.md)和[优化报告](OPTIMIZATION_REPORT.md)。
 
-[三栏冲突编辑器](docs/screenshots/git-merge.png) · [单篇历史版本](docs/screenshots/git-history.png)
+[单篇历史版本截图](docs/screenshots/git-history.png)
 
 NoteOne 项目许可证由所有者决定。第三方依赖沿用各自的许可证。

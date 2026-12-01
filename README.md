@@ -4,6 +4,8 @@ English · [简体中文](README.zh-CN.md)
 
 NoteOne is a local-first journal and notebook app for Windows and Android. It brings together rich-text writing, notebook organization, document transfer, and optional Git sync.
 
+![Notebook sidebar, timeline, and rich-text editor in NoteOne for Windows](docs/screenshots/windows-journal.png)
+
 ![Three-pane Git merge editor in the NoteOne Windows preview](docs/screenshots/git-merge.png)
 
 ## Features
